@@ -1,1 +1,2 @@
-Welcome to the helloSpringMVC wiki!
+2016 2학기 웹프레임워크 학사관리 과제입니다
+
